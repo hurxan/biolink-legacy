@@ -28,6 +28,10 @@
 </div>
 
 
+> [!WARNING]
+> **This project is no longer maintained.**
+> This is a legacy version of BioLink, built on Python 2.7 and kept here for reference only.
+> Please use the new BioLink project instead: **[BioLink](https://github.com/hurxan/biolink)**
 
 <!-- TABLE OF CONTENTS -->
 <details>
@@ -121,21 +125,6 @@ Launching BioLink for the very first time can take up to a few minutes, as all t
 ## Usage
 
 For more details about the usage of the software, please refer to the [BioLink Manual](https://github.com/hurxan/BioLink/blob/master/Manual.pdf)
-
-<p align="right">(<a href="#top">back to top</a>)</p>
-
-<!-- CONTRIBUTING -->
-## Contributing
-
-Contributions are highly appreciated.
-
-If you have a suggestion that would make this better, please fork the repo and create a pull request.
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
